@@ -1,0 +1,39 @@
+Panduan Praktis AI - Membuat Master Prompt Builder
+Oleh: Tinton Setiawan
+TUTORIAL PRAKTIS AI • TANPA CODING
+
+Cara Membuat Aplikasi "Master Prompt Builder" Otomatis dengan Google Gemini
+Panduan lengkap langkah demi langkah untuk mengubah ide satu kalimat menjadi instruksi AI terstruktur (6 Anatomi Prompt) secara gratis.
+
+1. Persiapan Aplikasi & Bahan yang Dibutuhkan
+- Aplikasi Utama: Google Gemini (bisa diakses melalui aplikasi mobile Gemini di Android/iOS maupun peramban web di gemini.google.com).
+- Fitur Wajib: Gemini Canvas (fitur bawaan di menu tambah (+) pada kolom obrolan Gemini untuk merakit dan menjalankan kode aplikasi web secara interaktif).
+- Gambar Referensi: Gambar bagan struktur "The Anatomy of a Prompt" yang memuat 6 pilar struktur instruksi (simpan gambar tersebut di galeri HP atau komputer Anda).
+- Teks Perintah (Prompt): Teks panduan pembuat aplikasi yang sudah disediakan di bawah (tinggal salin dan tempel).
+
+2. Memahami 6 Struktur Anatomi Prompt
+1. Role (Peran): Menetapkan identitas atau keahlian AI (contoh: "Bertindaklah sebagai Senior Growth Strategist...").
+2. Task (Tugas): Menjelaskan instruksi spesifik dan target utama yang harus dikerjakan oleh AI.
+3. Context (Konteks): Memberikan latar belakang situasi, batasan sumber daya, audiens, maupun data pendukung.
+4. Reasoning (Penalaran): Mengatur alur berpikir, tahapan logika, atau strategi yang harus diterapkan AI saat menyusun jawaban.
+5. Stop Conditions: Menentukan batasan kapan tugas dianggap selesai agar AI tidak melebar ke hal yang tidak relevan.
+6. Output (Keluaran): Mengatur format penyajian akhir (misalnya: bentuk tabel, poin terstruktur, rencana 90 hari, atau gaya bahasa).
+
+3. Langkah-Langkah Merakit Aplikasi
+- LANGKAH 1: Buka aplikasi Google Gemini di ponsel atau kunjungi situs resmi gemini.google.com melalui browser laptop/PC. Pastikan Anda sudah masuk (login) menggunakan akun Google Anda.
+- LANGKAH 2: Pilih Model AI Terbaik yang tersedia di bagian atas layar (misalnya Gemini Pro atau model penalaran terbaru demi kemampuan penyusunan kode maksimal).
+- LANGKAH 3: Aktifkan Fitur Gemini Canvas dengan mengetuk ikon tambah (+) di pojok kiri kolom ketik, lalu pilih Canvas.
+- LANGKAH 4: Unggah Gambar Referensi Struktur Prompt ("The Anatomy of a Prompt").
+- LANGKAH 5: Salin & Tempel Prompt Pembuat Aplikasi:
+  "Buatkan saya web app yang fokus membangun prompt sesuai struktur prompt pada gambar. Pengguna cukup mengisi prompt singkat, lalu AI akan menganalisisnya dan menghasilkan master prompt yang mengikuti struktur prompt dalam gambar tersebut."
+- LANGKAH 6: Ketuk tombol Kirim dan tunggu proses perakitan (sekitar 15-45 detik).
+- LANGKAH 7: Buka aplikasi web berjudul "Master Prompt Builder" / "Prompt Architect" yang muncul di sisi kanan layar.
+- LANGKAH 8: Masukkan ide singkat Anda dalam satu kalimat, atur bahasa dan gaya ketajaman, lalu klik Bangun Master Prompt.
+
+Contoh Input Ide Singkat untuk Diuji Coba:
+1. "Buatkan rencana peluncuran aplikasi task manager berbasis AI untuk startup dengan tim 2 orang."
+2. "Buatkan strategi konten Instagram dan TikTok selama 30 hari untuk bisnis kopi lokal."
+3. "Buatkan kurikulum belajar Python dari nol sampai bisa analisis data dalam 4 minggu."
+
+Disusun oleh: Tinton Setiawan
+"Mari belajar bersama memanfaatkan AI secara cerdas, bukan sekadar memakainya."

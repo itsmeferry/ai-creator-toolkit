@@ -1,0 +1,32 @@
+PANDUAN LENGKAP • GRATIS & OPEN-SOURCE
+YouTube Agent Skill untuk Claude (11 Skills)
+Link Download, Panduan Instalasi, dan Cara Menggunakan Otomatisasi Konten YouTube Tanpa API Key
+Disusun oleh: Tinton Setiawan | "Belajar bareng memanfaatkan AI, bukan sekedar memakainya."
+
+1. Link Download Repository
+Repository Resmi GitHub: https://github.com/Jakeschincariol/youtube-agent-skill
+
+2. Cara Pasang (Instalasi)
+Opsi A: Menggunakan Claude Code (Terminal / CLI) — Paling Cepat
+1. Pastikan Claude Code sudah terpasang di komputer Anda.
+2. Buka Terminal / Command Prompt, lalu arahkan ke folder proyek YouTube Anda.
+3. Jalankan perintah: npx skills add Jakeschincariol/youtube-agent-skill
+
+Opsi B: Menggunakan Claude Web atau Desktop (Claude Projects)
+1. Buka link GitHub di atas, klik Code > Download ZIP, lalu ekstrak.
+2. Buka Claude, masuk ke menu Projects, dan klik Create Project.
+3. Pada panel Project Knowledge, unggah seluruh file .md dari folder skills.
+4. Ketik perintah /yt-... di kolom chat di dalam Project tersebut.
+
+3. Daftar 11 Perintah (Commands)
+- /yt-viral (Riset): Mencari video paling viral di niche Anda dan membedah pola keberhasilannya.
+- /yt-plan (Riset): Menyusun jadwal upload mingguan yang realistis.
+- /yt-script (Produksi): Membuat naskah lengkap memakai 21 rumus hook terbukti.
+- /yt-package (Produksi): Merancang kombinasi judul dan konsep/brief thumbnail.
+- /yt-edit (Produksi): Membaca transkrip video mentah dan menandai detik diam/salah ucap.
+- /yt-seo (Optimasi): Menyusun deskripsi video, tags, dan kata kunci pencarian.
+- /yt-chapters (Optimasi): Membuat pembagian timestamp/chapter video otomatis dari transkrip.
+- /yt-shorts (Optimasi): Memotong ide konten Shorts dari video panjang lengkap dengan hook baru.
+- /yt-retention (Evaluasi): Menganalisis grafik/data retensi untuk menemukan titik penonton keluar.
+- /yt-comment (Evaluasi): Menyortir komentar masuk dan membuat draf balasan.
+- /yt-audit (Evaluasi): Mengevaluasi kondisi channel dan memberikan 1 perbaikan paling krusial.

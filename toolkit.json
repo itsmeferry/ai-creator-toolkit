@@ -1,0 +1,25 @@
+{
+  "name": "AI Creator Toolkit",
+  "version": "1.0.0",
+  "language": "id",
+  "source_archive": "Ai_skill.zip",
+  "source_documents": 10,
+  "platform_adapters": [
+    "Gemini",
+    "ChatGPT",
+    "Google AI Studio"
+  ],
+  "skills": [
+    "researcher",
+    "script-writer",
+    "fact-checker",
+    "youtube-content",
+    "prompt-architect"
+  ],
+  "agents": [
+    "peneliti",
+    "penulis",
+    "pemeriksa"
+  ],
+  "notes": "Platform support varies; manual upload/paste fallback is documented."
+}

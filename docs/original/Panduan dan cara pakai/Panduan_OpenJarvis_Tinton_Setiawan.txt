@@ -1,0 +1,30 @@
+PANDUAN PRAKTIS & TAUTAN RESMI
+Panduan Instalasi & Cara Pakai OpenJarvis
+Membangun Asisten & Agen AI Pribadi Lokal (Tanpa Biaya Langganan Cloud) — Dikembangkan oleh Stanford Hazy Research & SAIL
+Disusun oleh: Tinton Setiawan
+
+1. Tautan Resmi Download & Dokumentasi
+- Situs Resmi Stanford: https://openjarvis.stanford.edu/
+- Repositori GitHub: https://github.com/open-jarvis/OpenJarvis
+- Download Installer Desktop: https://github.com/open-jarvis/OpenJarvis/releases
+- Dokumentasi Lengkap: https://open-jarvis.github.io/OpenJarvis/
+
+2. Persiapan Perangkat (Spesifikasi Minimum)
+- Sistem Operasi: Windows 10/11 (x64/ARM64), macOS (Apple Silicon M1-M4 atau Intel), atau Linux.
+- Kapasitas RAM: Minimal 8 GB RAM (direkomendasikan 16 GB ke atas).
+- Penyimpanan Kosong: Minimal 10 GB ruang kosong.
+
+3. Cara Instalasi
+Metode A: Aplikasi Desktop GUI
+Unduh OpenJarvis-setup.exe (Windows) atau OpenJarvis.dmg (macOS) dari GitHub Releases dan instal seperti biasa.
+
+Metode B: Instalasi Satu Baris via Terminal
+- Windows (PowerShell): irm https://open-jarvis.github.io/OpenJarvis/install.ps1 | iex
+- macOS / Linux / WSL2: curl -fsSL https://open-jarvis.github.io/OpenJarvis/install.sh | bash
+
+4. Panduan Dasar Cara Pakai
+- Langkah 1: jarvis init (Mendeteksi spesifikasi perangkat dan memilih model AI lokal)
+- Langkah 2: jarvis doctor (Memeriksa kesiapan komponen sistem)
+- Langkah 3: jarvis gui (Membuka tampilan antarmuka visual Desktop UI)
+- Langkah 4: jarvis ask "Tulis ide konten..." (Bertanya langsung lewat terminal)
+- Langkah 5: jarvis model (Melihat daftar dan mengunduh model AI lokal lain)

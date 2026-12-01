@@ -1,0 +1,43 @@
+7 TOOLS AI GRATIS & OPEN-SOURCE
+Daftar repository GitHub untuk referensi video motion graphic • Diperiksa 16 November 2026
+
+Cara menggunakan daftar ini:
+Tekan tautan pada setiap tool untuk membuka halaman proyek. Baca bagian README dan Releases sebelum mengunduh atau memasang aplikasi. Pastikan memilih file yang sesuai dengan sistem operasi komputer Anda.
+
+1. Jan
+Fungsi: Chatbot AI lokal / offline
+Aplikasi untuk menjalankan model bahasa AI di komputer sendiri. Cocok untuk bertanya, berdiskusi, dan membantu pekerjaan tanpa harus selalu memakai layanan chatbot berbasis web. Model AI perlu diunduh dan kemampuan bergantung pada spesifikasi perangkat.
+Link: https://github.com/janhq/jan
+
+2. Upscayl
+Fungsi: Memperbesar dan meningkatkan kualitas gambar
+Aplikasi desktop open-source untuk memperbesar gambar beresolusi rendah dengan model AI. Tersedia untuk Windows, macOS, dan Linux. Hasil akhir tetap bergantung pada kualitas gambar sumber dan model yang digunakan.
+Link: https://github.com/upscayl/upscayl
+
+3. Buzz
+Fungsi: Transkripsi dan terjemahan audio
+Mengubah audio atau video menjadi teks, termasuk transkripsi langsung dari mikrofon. Buzz menggunakan model Whisper dan dapat bekerja secara offline setelah aplikasi serta model yang diperlukan terpasang.
+Link: https://github.com/chidiwilliams/buzz
+
+4. Ultimate Vocal Remover GUI
+Fungsi: Memisahkan vokal dan musik
+Aplikasi berbasis model pemisahan sumber audio untuk memisahkan vokal dari instrumen atau membuat stem audio. Berguna untuk kebutuhan editing, latihan musik, dan karaoke. Perhatikan ukuran installer dan kebutuhan model tambahan.
+Link: https://github.com/Anjok07/ultimatevocalremovergui
+
+5. Meetily
+Fungsi: Transkripsi dan ringkasan meeting
+Asisten meeting yang berfokus pada privasi. Repository menjelaskan fitur transkripsi di perangkat dan pembuatan ringkasan dengan model lokal. Beberapa fitur lanjutan dapat berbeda antara edisi komunitas dan versi Pro.
+Link: https://github.com/Zackriya-Solutions/meetily
+
+6. Chatterbox
+Fungsi: Text-to-speech / mengubah teks menjadi suara
+Repositori model text-to-speech open-source dari Resemble AI. Catatan penting: README repositori menyatakan proyek ini menjadi arsip riset dan tidak lagi dipelihara sejak Agustus 2026. Gunakan sebagai referensi/eksperimen, bukan pilihan utama untuk proyek yang membutuhkan dukungan aktif.
+Link: https://github.com/resemble-ai/chatterbox
+
+7. ComfyUI
+Fungsi: Workflow generasi gambar dan video AI
+Antarmuka berbasis node untuk menyusun workflow generasi dan pemrosesan gambar AI. Kemampuan membuat video bergantung pada model, node tambahan, dan konfigurasi yang dipasang. Biasanya membutuhkan perangkat dengan GPU yang memadai.
+Link: https://github.com/comfyanonymous/ComfyUI
+
+Catatan penting:
+Gratis dan open-source bukan berarti tanpa biaya atau tanpa syarat. Beberapa tool membutuhkan model AI tambahan, ruang penyimpanan, GPU, atau proses instalasi yang cukup teknis. Periksa lisensi, persyaratan sistem, dan petunjuk resmi sebelum digunakan.

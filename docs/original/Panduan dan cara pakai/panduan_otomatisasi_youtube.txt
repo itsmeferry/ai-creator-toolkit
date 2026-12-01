@@ -1,0 +1,32 @@
+Panduan Membangun Mesin Konten YouTube Otomatis
+Penjelasan Super Simpel Langkah demi Langkah • Disusun oleh Tinton Setiawan
+
+LANGKAH 1 • ORKESTRATOR (Mandor Pabrik)
+Membuat Ban Berjalan & Jadwal Kerja Otomatis
+- n8n (Bisa diinstal gratis di komputer sendiri / cloud): https://n8n.io
+- Make (Tampilan visual bulat-bulat yang ramah pemula): https://www.make.com
+
+LANGKAH 2 • OTAK & RISET (Profesor Pintar)
+Mencari Fakta & Menulis Cerita Pendek
+- DeepSeek API (AI cerdas dan sangat hemat biaya): https://platform.deepseek.com
+- Google Gemini API (Punya kuota gratis harian): https://aistudio.google.com
+- Tavily Search API (Mesin pencari khusus AI agar fakta valid): https://tavily.com
+
+LANGKAH 3 • SUARA & SUBTITLE (Penyiar Radio & Juru Ketik Kilat)
+Mengubah Teks Jadi Suara & Layar Subtitle
+- ElevenLabs (Suara narator AI sangat natural seperti manusia): https://elevenlabs.io
+- OpenAI Whisper (Membuat file subtitle akurat): https://github.com/openai/whisper
+
+LANGKAH 4 • PERAKIT VIDEO OTOMATIS (Mesin Cetak Ajaib)
+Menggabungkan Gambar, Suara & Animasi Tanpa Ngedit Manual
+- FFmpeg (Alat gratis berbasis kode untuk menggabung audio & video): https://ffmpeg.org
+- Remotion (Membuat animasi motion graphic menggunakan kode): https://www.remotion.dev
+- Creatomate (Alternatif pakai templat visual siap pakai): https://creatomate.com
+
+LANGKAH 5 • KURIR PENGANTAR (Kurir Paket YouTube)
+Mengunggah Video ke YouTube Secara Otomatis (Draft / Unlisted)
+- YouTube Data API v3 (Jalur resmi gratis dari Google/YouTube): https://console.cloud.google.com
+
+Aturan Emas:
+Jangan lepas tangan 100%! Selalu simpan video sebagai Draft / Unlisted terlebih dahulu, tonton sebentar untuk mengecek gambar dan suaranya, baru tekan tombol Publish sendiri.
+Disusun oleh: Tinton Setiawan

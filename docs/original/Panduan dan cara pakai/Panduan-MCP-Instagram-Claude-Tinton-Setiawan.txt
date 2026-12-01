@@ -1,0 +1,31 @@
+Panduan Setup & Kumpulan Prompt Claude AI x Instagram
+Cara menghubungkan data analitik Instagram Insights ke Claude menggunakan Remote MCP Server
+Disusun oleh: Tinton Setiawan
+
+1. Syarat Wajib Sebelum Mulai
+- Akun Instagram Profesional: Akun wajib sudah diubah ke mode Business atau Creator (akun pribadi tidak didukung API Meta).
+- Terhubung ke Facebook Page: Akun Instagram wajib sudah tertaut (linked) dengan sebuah halaman Facebook (Facebook Page).
+- Akun Porter Metrics: Buat akun gratis di portermetrics.com dan hubungkan sumber data Instagram Insights Anda.
+
+2. Salin Tautan Remote MCP Server
+URL: https://mcp.portermetrics.com/mcp
+
+3. Langkah Pemasangan di Claude AI
+1. Buka claude.ai dan masuk ke akun Claude Anda terlebih dahulu.
+2. Klik menu Customize > Connectors.
+3. Klik tombol Add custom connector.
+4. Isi bagian Name (misalnya: Porter Metrics) dan tempel URL https://mcp.portermetrics.com/mcp ke kolom Remote MCP server URL.
+5. Klik Add, lalu lakukan otorisasi (login) menggunakan akun yang sama dengan akun Porter Metrics Anda.
+6. Buka obrolan baru (New Chat), pastikan konektor aktif pada ikon + di kolom chat, dan mulai masukkan prompt.
+
+4. Kumpulan Prompt Analisis Instagram Siap Pakai
+- PROMPT 1 (Bedah Penyebab Reels Terakhir Sepi):
+  "Analisis performa Reels terakhir saya dalam 15 hari terakhir. Bandingkan metrik plays, reach, shares, dan saves-nya dengan rata-rata performa Reels saya lainnya. Jelaskan kemungkinan penyebab kenapa konten ini kurang optimal dan berikan 3 poin perbaikan konkret."
+- PROMPT 2 (Mencari Pola Konten Paling Viral):
+  "Tarik data semua postingan dan Reels saya dalam 15 hari terakhir. Urutkan 3 konten dengan jumlah save dan share tertinggi, lalu identifikasi pola topik, format, serta gaya hook yang membuat audiens membagikan konten tersebut."
+- PROMPT 3 (Membuat Naskah Reels Baru Berdasarkan Data):
+  "Berdasarkan data performa konten saya dalam 15 hari terakhir, buatkan 3 ide konsep dan naskah lengkap Reels baru (lengkap dengan hook 3 detik pertama, isi, dan call-to-action) yang relevan dengan minat audiens saya."
+- PROMPT 4 (Evaluasi Rasio Interaksi Save dan Share Rate):
+  "Hitung rasio save-to-reach dan share-to-reach dari 5 konten terakhir akun Instagram saya. Beri tahu mana yang memiliki engagement rate tertinggi dan identifikasi mana yang paling disukai pengikut lama vs audiens baru."
+- PROMPT 5 (Audit Performa & Rencana Konten Mingguan):
+  "Bertindaklah sebagai Social Media Strategist. Rangkum performa akun Instagram saya selama 15 hari terakhir dalam bentuk poin-poin singkat, lalu buatkan jadwal rekomendasi jenis konten untuk 7 hari ke depan agar jangkauan akun meningkat."

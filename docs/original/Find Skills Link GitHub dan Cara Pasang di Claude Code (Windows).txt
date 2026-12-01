@@ -1,0 +1,46 @@
+Find Skills: Link GitHub dan Cara Pasang di Claude Code (Windows)
+
+Link GitHub dan sumber
+Skill find-skills dibuat oleh Vercel dan membantu Claude mencari serta memasang skill lain. Alamat resminya ada di tabel ini.
+
+- Repo GitHub (sumber skill): https://github.com/vercel-labs/skills
+- Halaman skill di direktori: https://mcpservers.org/agent-skills/vercel/find-skills
+- Katalog skill: https://skills.sh/
+- Dokumentasi pasang Claude Code: https://code.claude.com/docs/en/setup.md
+
+Cara pasang di Claude Code (Windows)
+Find-skills dipasang lewat alat bernama skills, yang butuh Node.js 22.20 atau lebih baru. Ikuti urutan ini, satu per satu.
+
+Tahap A. Pasang Claude Code
+1. Buka PowerShell: klik Start, ketik PowerShell, lalu Enter. Tandanya baris diawali PS C:\.
+2. Tempel perintah ini, lalu Enter. Tidak perlu mode Administrator, dan tidak ada tulisan progres selama mengunduh.
+   irm https://claude.ai/install.ps1 | iex
+3. Tutup PowerShell, buka lagi, lalu cek hasilnya. Kalau muncul nomor versi, berhasil.
+   claude --version
+Cara lain, kalau memakai WinGet:
+   winget install Anthropic.ClaudeCode
+
+Claude Code butuh akun Pro, Max, Team, Enterprise, atau Console. Akun Claude gratis tidak termasuk. Login dengan mengetik claude, lalu ikuti petunjuk di browser.
+
+Tahap B. Pasang Node.js
+4. Cek dulu apakah sudah ada:
+   node --version
+Kalau muncul v22.20 atau lebih baru, lanjut ke Tahap C. Kalau belum ada atau lebih lama, unduh versi LTS dari https://nodejs.org/en/download, pasang, lalu tutup dan buka PowerShell lagi.
+
+Tahap C. Pasang find-skills
+5. Jalankan perintah ini. Opsi -g memasangnya untuk semua proyek, dan -a claude-code memilih Claude Code sebagai tujuan.
+   npx skills add vercel-labs/skills --skill find-skills -g -a claude-code
+6. Kalau diminta konfirmasi, setujui. Kalau ada pilihan agen, pilih claude-code.
+
+Cara pakai, cek berhasil, dan catatan
+1. Masuk ke folder proyek, lalu jalankan Claude Code:
+   cd C:\Users\NamaKamu\proyek-saya
+   claude
+2. Di dalam Claude Code, ketik contoh permintaan ini: carikan skill untuk membuat presentasi. Find-skills akan mencari di skills.sh, menampilkan pilihan beserta jumlah pasangnya, lalu memasangnya kalau kamu setuju.
+3. Cek skill yang sudah terpasang dengan perintah npx skills list -g, atau lihat isi folder %USERPROFILE%\.claude\skills.
+
+Catatan penting:
+- Perintah npx skills add ... -a claude-code dan lokasi folder .claude\skills mengikuti README alat skills dan dokumentasi Claude Code. Belum dicoba langsung di Windows, jadi tes sekali sebelum direkam.
+- Skill baru biasanya terbaca setelah Claude Code dimulai ulang. Tutup dengan /exit, lalu jalankan claude lagi.
+- Pasang skill hanya dari sumber yang jelas. Cek jumlah pasang dan reputasi pembuatnya sebelum setuju.
+- Kalau claude tidak dikenali setelah pasang, tutup dan buka lagi PowerShell. Masih gagal? Lihat panduan troubleshoot: https://code.claude.com/docs/en/troubleshoot-install.md

@@ -1,0 +1,22 @@
+PANDUAN PRAKTIS & CHEAT SHEET
+3 Skill Wajib Claude Code untuk Semua Proyek
+Disusun & Dibagikan oleh: Tinton Setiawan
+
+1. Superpowers (obra/superpowers)
+- Fokus: Perencanaan Terstruktur & Kualitas Eksekusi
+- Perintah Instalasi: npx skills add obra/superpowers
+- Link GitHub: https://github.com/obra/superpowers
+
+2. Caveman (JuliusBrussee/caveman)
+- Fokus: Efisiensi Kuota Token & API Gratis (Hemat hingga 70%)
+- Perintah Instalasi: npx skills add JuliusBrussee/caveman
+- Link GitHub: https://github.com/JuliusBrussee/caveman
+
+3. Productivity (Anthropic Official Plugin)
+- Fokus: Manajemen Tugas, Jadwal & Memori Proyek
+- Perintah Instalasi: claude plugin install productivity@knowledge-work-plugins
+- Link Resmi: https://claude.com/marketplace/plugins/productivity | https://github.com/anthropics/knowledge-work-plugins
+
+Cara Pemasangan:
+- Metode A (Terminal / Claude Code CLI): Masuk ke folder proyek, jalankan perintah instalasi di atas, lalu jalankan claude.
+- Metode B (Manual ZIP di Claude.ai Web & Desktop): Download ZIP dari GitHub, aktifkan Code execution and file creation di Settings > Capabilities, lalu unggah di Customize > Skills > Add > Upload skill.

@@ -1,0 +1,26 @@
+Panduan 7 Tahap Bikin Video Animasi
+Nov 16, 2026 • @Tinton
+
+Dari folder kosong sampai video animasi tokoh balok yang mulutnya ikut suara, lengkap dengan subtitle kata demi kata.
+
+Siapkan dulu (sekali saja):
+1. Node.js versi 22 (node --version)
+2. Proyek Remotion kosong: npx --yes create-video@latest --yes --blank animasi-saya
+3. Isi folder public dengan public/suara.mp3 (serta public/musik.mp3 dan public/efek.mp3 untuk tahap lanjutan).
+4. Buka OpenCode di folder animasi-saya.
+
+Tahap 1: Bikin tokoh dari balok
+Buat proyek video vertikal 1080x1920, 30 fps. Buat src/Tokoh.tsx berupa tokoh SVG dari kotak-kotak dengan 4 props: mulut (0-1), mata (boolean), miring (derajat), naik (piksel). Cek dengan: npx remotion still Video out/tokoh.png --frame=0
+
+Tahap 2: Tulis naskah pendek
+Tulis naskah santai sekitar 80-150 kata (30-60 detik) di src/naskah.txt. Tandai 1-2 kata penting per kalimat dengan tanda bintang (*kata*) agar berwarna kuning di subtitle.
+
+Tahap 3: Ubah naskah jadi suara, lalu jadi data
+3a. Simpan audio narasi sebagai public/suara.mp3.
+3b. Buat scripts/analisis-suara.mjs untuk mengekstrak amplitudo suara (amp) dan tebakan waktu kalimat menjadi src/suara-data.json menggunakan ffmpeg Remotion, lalu jalankan: node scripts/analisis-suara.mjs
+
+Tahap 4: Gerakkan mulut, mata, dan kepala
+Hubungkan src/suara-data.json ke src/Video.tsx: mulut = amp[frame], mata berkedip tiap 90 frame (frame % 90 < 4), kepala miring dan naik-turun menggunakan fungsi sinus, serta tambahkan komponen <Audio src={staticFile('suara.mp3')} />.
+
+Tahap 5: Pasang subtitle kata demi kata
+Buat src/naskah.ts berisi array [mulai, selesai, teks] dan komponen src/Subtitle.tsx yang menampilkan kata demi kata secara proporsional dengan highlight kuning (#facc15) untuk kata bertanda bintang.
