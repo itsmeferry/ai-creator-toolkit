@@ -1,21 +1,16 @@
-# Panduan Penggunaan
+# Usage Guide
 
-## Alur umum
-1. Tentukan tujuan: riset, naskah, audit fakta, strategi YouTube, atau pembuatan prompt.
-2. Sediakan bahan: tautan, transkrip, catatan, data analitik, atau dokumen.
-3. Pilih skill terkait di `skills/`.
-4. Jalankan agent secara berurutan bila tugas membutuhkan beberapa tahap.
-5. Tinjau semua fakta, hak penggunaan media, dan output akhir.
+## Single skill
+Pilih satu folder di `skills/`, baca `SKILL.md`, lalu berikan konteks dan input sesuai bagian Inputs.
 
-## Pipeline Peneliti → Penulis → Pemeriksa
-- Peneliti: kumpulkan fakta, catat sumber, dan tulis hal yang belum diketahui.
-- Penulis: ubah bahan terverifikasi menjadi draft tanpa menambahkan klaim baru.
-- Pemeriksa: cocokkan klaim draft terhadap bahan dan tandai yang tidak didukung.
+## Multi-agent content workflow
+1. Peneliti mengirim research brief dengan ID R-01, R-02, dst.
+2. Penulis menyusun draft dan mempertahankan ID sumber.
+3. Pemeriksa mengaudit tiap klaim dan memberi status.
+4. Pemilik konten memutuskan revisi dan publikasi.
 
-## Menggunakan skill
-Setiap direktori skill berisi `SKILL.md`. Pada host yang mendukung skill, pasang sesuai dokumentasi host. Pada host yang tidak mendukung pemuatan skill, unggah atau tempel isi file tersebut sebagai instruksi.
+## YouTube commands
+Perintah `/yt-*` di `skills/youtube-content/SKILL.md` adalah command convention/prompt shortcut. Ketersediaan slash command sebagai fitur native bergantung pada platform; bila tidak didukung, tulis command tersebut sebagai instruksi chat biasa.
 
-## Penanganan data
-- Jangan masukkan data pribadi sensitif yang tidak diperlukan.
-- Hapus kredensial dari dokumen sebelum mengunggah.
-- Simpan API key di environment variable, misalnya `GEMINI_API_KEY`, bukan di repository.
+## Local creator tools in original materials
+Dokumen sumber membahas Jan, Upscayl, Buzz, Ultimate Vocal Remover GUI, Meetily, Chatterbox, ComfyUI, OpenJarvis, Remotion, n8n/Make, Whisper, FFmpeg, serta koneksi Instagram Insights melalui Porter Metrics MCP. Detail dan tautan tetap ada pada `docs/original/`; verifikasi dokumentasi dan status proyek sebelum instalasi karena versi dan dukungan dapat berubah.

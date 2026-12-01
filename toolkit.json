@@ -1,25 +1,41 @@
 {
   "name": "AI Creator Toolkit",
   "version": "1.0.0",
-  "language": "id",
-  "source_archive": "Ai_skill.zip",
-  "source_documents": 10,
-  "platform_adapters": [
-    "Gemini",
-    "ChatGPT",
-    "Google AI Studio"
-  ],
   "skills": [
-    "researcher",
-    "script-writer",
-    "fact-checker",
-    "youtube-content",
-    "prompt-architect"
+    {
+      "id": "researcher",
+      "path": "skills/researcher/SKILL.md",
+      "title": "Researcher"
+    },
+    {
+      "id": "script-writer",
+      "path": "skills/script-writer/SKILL.md",
+      "title": "Script Writer"
+    },
+    {
+      "id": "fact-checker",
+      "path": "skills/fact-checker/SKILL.md",
+      "title": "Fact Checker"
+    },
+    {
+      "id": "youtube-content",
+      "path": "skills/youtube-content/SKILL.md",
+      "title": "YouTube Content"
+    },
+    {
+      "id": "prompt-architect",
+      "path": "skills/prompt-architect/SKILL.md",
+      "title": "Prompt Architect"
+    }
   ],
-  "agents": [
+  "agent_flow": [
     "peneliti",
     "penulis",
     "pemeriksa"
   ],
-  "notes": "Platform support varies; manual upload/paste fallback is documented."
+  "platform_guides": [
+    "gemini",
+    "chatgpt",
+    "ai-studio"
+  ]
 }

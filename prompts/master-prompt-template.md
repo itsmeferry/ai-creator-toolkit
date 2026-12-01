@@ -1,34 +1,38 @@
-# Master Prompt Template — 6 Anatomi
+# Master Prompt Template — Six-Part Anatomy
 
-Salin dan lengkapi bagian berikut:
+Salin template dan isi bagian dalam tanda kurung siku.
 
-## 1. Role
-Bertindaklah sebagai [peran/keahlian] dengan pengalaman dalam [bidang relevan].
+```text
+## ROLE
+Bertindak sebagai [peran/kompetensi relevan].
 
-## 2. Task
-Kerjakan [tugas spesifik]. Hasil utama yang diharapkan adalah [hasil terukur].
+## TASK
+Kerjakan [tugas spesifik]. Hasil utama yang diharapkan: [hasil].
 
-## 3. Context
-- Latar belakang:
-- Audiens:
-- Bahan/sumber:
-- Batasan:
-- Platform/kanal:
+## CONTEXT
+- Latar belakang: [konteks]
+- Audiens: [audiens]
+- Bahan/sumber: [lampiran/tautan/data]
+- Batasan: [waktu, biaya, format, platform]
+- Asumsi yang diizinkan: [jika ada]
 
-## 4. Reasoning / Method
-Gunakan tahapan kerja yang dapat diperiksa:
-1. Analisis kebutuhan dan bahan.
-2. Identifikasi kekurangan informasi.
-3. Susun solusi/draft.
-4. Periksa konsistensi dan kualitas.
-Jangan tampilkan chain-of-thought privat; berikan ringkasan metode dan alasan keputusan yang relevan.
+## REASONING / WORKFLOW
+Kerjakan secara bertahap:
+1. Pahami input dan identifikasi kekurangan.
+2. Susun pendekatan.
+3. Kerjakan dan periksa hasil.
+4. Jelaskan ringkasan metode dan alasan keputusan yang relevan.
+Jangan mengungkap chain-of-thought privat.
 
-## 5. Stop Conditions
-Selesaikan ketika [kriteria selesai]. Jangan [larangan]. Jika informasi penting tidak tersedia, tanyakan atau tandai sebagai belum diketahui.
+## STOP CONDITIONS
+- Jangan mengarang fakta atau sumber.
+- Jika input penting tidak tersedia, ajukan satu pertanyaan paling penting.
+- Berhenti ketika [kriteria selesai].
+- Jangan melakukan tindakan eksternal tanpa izin eksplisit.
 
-## 6. Output
-- Bahasa:
-- Format:
-- Struktur:
-- Panjang:
-- Kriteria kualitas:
+## OUTPUT
+- Bahasa: [bahasa]
+- Format: [tabel/bullet/dokumen/kode]
+- Struktur: [bagian wajib]
+- Kriteria kualitas: [akurasi, kelengkapan, gaya]
+```

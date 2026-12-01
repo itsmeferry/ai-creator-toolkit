@@ -1,16 +1,11 @@
-# Contoh Pipeline YouTube
+# Example Workflow — YouTube
 
-## Input
-Topik video, target audiens, durasi, referensi, dan platform.
+Alur yang disarankan:
+1. Researcher: riset topik dan kumpulkan sumber.
+2. Script Writer: tulis naskah dengan referensi ID sumber.
+3. Fact Checker: audit klaim sebelum produksi.
+4. YouTube Content: siapkan judul, thumbnail brief, deskripsi, chapters, dan Shorts.
 
-## Tahap 1 — Peneliti
-Gunakan `agents/peneliti.md` dan `skills/researcher/SKILL.md`. Hasilkan ringkasan dan daftar sumber.
+Untuk otomasi video, sumber awal juga memuat referensi n8n/Make, Gemini API, DeepSeek API, Tavily, ElevenLabs, Whisper, FFmpeg, Remotion, Creatomate, dan YouTube Data API. Lihat `docs/original/Panduan dan cara pakai/panduan_otomatisasi_youtube.txt`.
 
-## Tahap 2 — Penulis
-Gunakan `agents/penulis.md` dan `skills/youtube-content/SKILL.md`. Buat hook, outline, naskah, judul, deskripsi, dan ide thumbnail.
-
-## Tahap 3 — Pemeriksa
-Gunakan `agents/pemeriksa.md` dan `skills/fact-checker/SKILL.md`. Tandai klaim yang tidak didukung dan revisi yang diperlukan.
-
-## Tahap 4 — Persetujuan
-Periksa hak penggunaan aset, kualitas audio/video, metadata, dan privasi. Upload sebagai Draft/Unlisted terlebih dahulu.
+**Human review:** simpan upload sebagai Draft/Unlisted, cek visual, audio, subtitle, hak aset, dan metadata sebelum memutuskan publish.

@@ -1,9 +1,8 @@
-name: Validate repository
-
+name: Validate Toolkit
 on:
   push:
   pull_request:
-
+  workflow_dispatch:
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -12,5 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Validate structure
+      - name: Validate repository
         run: python scripts/validate_repository.py
+      - name: List skills
+        run: python scripts/list_skills.py

@@ -1,16 +1,18 @@
-# Indeks Materi Sumber
+# Source Notes & Attribution
 
-Seluruh file di bawah disalin dari `Ai_skill.zip` yang diberikan pengguna dan disimpan di `docs/original/`.
+## Supplied source archive
+The ten original text documents supplied as `Ai_skill.zip` are preserved verbatim under `docs/original/`. They are the source basis for the reference guides and workflow concepts in this repository.
 
-- `Daftar_7_Tools_AI_Gratis_Open_Source_Link_GitHub.txt`
-- `Find Skills Link GitHub dan Cara Pasang di Claude Code (Windows).txt`
-- `Panduan dan cara pakai/Panduan_Pembuatan_3_Agent_OpenCode.txt`
-- `Panduan dan cara pakai/Panduan_7_Tahap_Bikin_Video_Animasi.txt`
-- `Panduan dan cara pakai/Panduan_Instalasi_3_Skill_Claude_Code-v2.txt`
-- `Panduan dan cara pakai/Panduan_OpenJarvis_Tinton_Setiawan.txt`
-- `Panduan dan cara pakai/panduan-youtube-agent-skill-tinton-setiawan.txt`
-- `Panduan dan cara pakai/panduan_otomatisasi_youtube.txt`
-- `Panduan dan cara pakai/Panduan-MCP-Instagram-Claude-Tinton-Setiawan.txt`
-- `Panduan dan cara pakai/Panduan_Lengkap_Master_Prompt_Gemini_Tinton_Setiawan.txt`
+The source documents identify Tinton Setiawan as author/compiler on several guides and include third-party projects and links. This toolkit does not claim ownership of those third-party tools, repositories, logos, or documentation.
 
-Atribusi mengikuti nama penyusun/pembagi yang tercantum pada masing-masing materi. Penyalinan ini tidak menyatakan kepemilikan atas tool, repository, merek, atau materi pihak ketiga yang ditautkan.
+## Transformation policy
+- Original documents are preserved without silently rewriting their contents.
+- New `SKILL.md` files are operational adaptations/generalized workflows inspired by the supplied material; they are not represented as official skills from the third-party projects mentioned.
+- Links, version requirements, availability, and licensing can change. Check each upstream project's official documentation before use.
+- Attribution in source files is retained where present.
+
+## Third-party projects referenced by original materials
+See the original documents for the exact context and links, including Vercel Skills, Claude Code, OpenCode, OpenJarvis, YouTube Agent Skill, Remotion, Porter Metrics, n8n, Make, Gemini, DeepSeek, Tavily, ElevenLabs, Whisper, FFmpeg, Creatomate, and the seven desktop AI tools.
+
+## Rights
+No blanket redistribution permission is implied for third-party software, trademarks, models, or linked content. Review `LICENSE-NOTICE.md` before redistributing.

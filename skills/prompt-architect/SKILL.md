@@ -1,24 +1,48 @@
 ---
 name: prompt-architect
-description: Mengubah ide singkat menjadi master prompt terstruktur menggunakan enam anatomi prompt.
+description: Ubah ide singkat menjadi prompt operasional dengan enam anatomi prompt.
 ---
 
-# Prompt Architect Skill
+# Prompt Architect
 
-Gunakan enam bagian:
-1. Role — peran/keahlian yang diperlukan.
-2. Task — tugas dan hasil utama.
-3. Context — latar belakang, audiens, bahan, dan batasan.
-4. Reasoning — metode/tahapan kerja yang diminta; minta ringkasan alasan atau langkah yang dapat diperiksa, bukan chain-of-thought privat.
-5. Stop Conditions — kondisi selesai, batas cakupan, dan hal yang tidak boleh dilakukan.
-6. Output — format, bahasa, struktur, panjang, dan kriteria kualitas.
 
-## Prosedur
-1. Ekstrak tujuan dari ide pengguna.
-2. Identifikasi informasi yang hilang; gunakan asumsi eksplisit hanya jika aman.
-3. Susun prompt dengan keenam bagian.
-4. Tambahkan kriteria penerimaan dan contoh input/output jika bermanfaat.
-5. Pastikan prompt tidak meminta data rahasia atau tindakan eksternal tanpa izin.
+## When to use
+Gunakan saat pengguna meminta prompt yang lebih jelas, lengkap, reusable, atau siap dipakai pada model/platform tertentu.
 
-## Output
-Master prompt siap salin, diikuti catatan asumsi dan variabel yang dapat disesuaikan.
+## Six-part prompt anatomy
+1. **Role** — peran/kompetensi yang relevan.
+2. **Task** — tindakan spesifik dan hasil utama.
+3. **Context** — latar belakang, audiens, bahan, batasan, dan asumsi.
+4. **Reasoning** — tahapan kerja yang dapat dijelaskan, bukan permintaan membuka chain-of-thought privat.
+5. **Stop Conditions** — batas ruang lingkup, kondisi cukup, dan kapan harus bertanya.
+6. **Output** — format, struktur, bahasa, dan kriteria kualitas.
+
+## Workflow
+1. Pahami tujuan dan platform target.
+2. Identifikasi input yang tersedia dan detail penting yang hilang.
+3. Buat prompt yang memisahkan instruksi, konteks, data, dan output.
+4. Tambahkan guardrail anti-halusinasi, aturan sumber, dan penanganan ketidakpastian.
+5. Sesuaikan format dengan target (Gemini, ChatGPT, Google AI Studio, atau tool lain).
+6. Sertakan placeholder yang mudah diganti.
+7. Tambahkan cara uji dan kriteria keberhasilan jika prompt dipakai berulang.
+
+## Output contract
+Berikan:
+- Ringkasan tujuan prompt.
+- Prompt final dalam code block siap salin.
+- Penjelasan enam bagian.
+- Placeholder yang perlu diisi.
+- Test case singkat dan expected behavior.
+
+## Example
+**Input:** "Buat AI bantu bikin kalender konten kopi lokal."
+
+**Output ringkas:** Prompt dengan Role Content Strategist; Task kalender 30 hari; Context brand/audiens/kapasitas; Reasoning berupa langkah perencanaan; Stop Conditions agar tidak mengarang data; Output tabel mingguan plus KPI asumsi.
+
+## Quality checklist
+- [ ] Instruksi dapat dieksekusi.
+- [ ] Konteks dan output jelas.
+- [ ] Batasan dan kondisi berhenti eksplisit.
+- [ ] Tidak meminta model mengungkap chain-of-thought privat.
+- [ ] Ada cara evaluasi hasil.
+

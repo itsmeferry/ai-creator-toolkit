@@ -1,16 +1,23 @@
-# ChatGPT
+# ChatGPT Setup
 
-## ChatGPT Projects
-1. Buat Project baru.
-2. Unggah `AGENTS.md`, skill terkait dari `skills/*/SKILL.md`, dan dokumen sumber yang diperlukan.
-3. Tempel instruksi inti berikut pada project instructions:
+ChatGPT tidak otomatis memuat file SKILL.md hanya karena repository GitHub tersedia.
 
-   Ikuti AGENTS.md. Gunakan skill yang relevan. Bedakan fakta, interpretasi, dan asumsi. Jangan mengarang sumber. Jika bahan kurang, tanyakan atau tandai kekurangannya.
+## Option A — ChatGPT Project
+1. Buat Project.
+2. Unggah `AGENTS.md`, `docs/SKILL-CATALOG.md`, dan skill yang dibutuhkan (file `SKILL.md`).
+3. Tempel instruksi dari `AGENTS.md` ke Project instructions.
+4. Mulai chat dengan menyebut nama skill yang ingin digunakan.
 
-4. Mulai chat dengan menjelaskan tujuan dan file yang harus dijadikan dasar.
+## Option B — Custom GPT
+1. Buat/konfigurasi GPT sesuai fitur yang tersedia pada akun.
+2. Masukkan ringkasan aturan ke Instructions.
+3. Unggah dokumen skill sebagai Knowledge.
+4. Uji menggunakan `examples/skill-smoke-tests.md`.
 
-## Custom GPT
-Masukkan aturan ringkas dari `AGENTS.md` ke Instructions. Unggah dokumen relevan sebagai Knowledge. Untuk pemeliharaan, perbarui file Knowledge saat repository berubah.
+## Prompt starter
+```text
+Gunakan skill [nama-skill] dari file Knowledge. Ikuti workflow dan output contract.
+Jangan mengklaim membaca sumber eksternal yang tidak tersedia. Nyatakan asumsi dan keterbatasan.
+```
 
-## Catatan
-Memberi ChatGPT URL repository saja tidak menjamin ia membaca semua file atau mengaktifkan skill. Unggah file atau gunakan integrasi yang memang tersedia dan telah diotorisasi.
+Batasan: unggah file dan kemampuan Projects/GPT mengikuti batas akun dan fitur produk saat digunakan. Skill di sini adalah instruksi reusable, bukan plugin/action otomatis.

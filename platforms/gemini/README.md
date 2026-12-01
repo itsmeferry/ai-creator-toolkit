@@ -1,13 +1,17 @@
-# Gemini
+# Gemini Setup
 
-## Cara pakai
-1. Buka Gemini atau lingkungan pengembangan yang mendukung instruksi proyek.
-2. Untuk percakapan biasa, unggah `GEMINI.md`, `AGENTS.md`, dan skill yang relevan sebagai konteks atau tempel instruksinya.
-3. Untuk Gemini CLI/workspace yang mendukung `GEMINI.md`, letakkan file tersebut di root proyek.
-4. Berikan bahan sumber dan minta output sesuai skill.
+## Project context
+1. Buka folder proyek yang akan dikerjakan.
+2. Gunakan `GEMINI.md` di root sebagai instruksi konteks untuk workflow/klien yang membaca file tersebut.
+3. Salin skill relevan dari `skills/<nama>/SKILL.md` ke konteks percakapan atau file proyek.
+4. Sertakan sumber/dokumen yang diperlukan; jangan menganggap Gemini telah mengakses isi repository hanya karena URL disebutkan.
 
-## Prompt awal
-Baca instruksi proyek pada `GEMINI.md` dan `AGENTS.md`. Pilih skill yang paling sesuai dari folder `skills/`. Sebelum menyusun jawaban, jelaskan bahan yang tersedia dan informasi yang masih kurang. Jangan mengarang fakta atau sumber.
+## Suggested prompt
+```text
+Gunakan instruksi proyek GEMINI.md. Untuk tugas ini, ikuti skill:
+[researcher | script-writer | fact-checker | youtube-content | prompt-architect]
+Baca SKILL.md yang relevan jika file tersedia. Nyatakan keterbatasan akses dan jangan mengarang sumber.
+```
 
-## API
-Untuk aplikasi berbasis Gemini API, gunakan dokumentasi resmi Google AI for Developers. Simpan kredensial di environment variable `GEMINI_API_KEY`; jangan commit file `.env`.
+## Compatibility note
+`GEMINI.md` adalah file instruksi proyek yang dapat digunakan pada workflow yang mendukung konteks file. Dukungan otomatis bergantung pada aplikasi/agent Gemini yang dipakai. Untuk Gemini web, tempel instruksi atau unggah file sebagai konteks.

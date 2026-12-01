@@ -1,28 +1,29 @@
+#!/usr/bin/env python3
+"""Validate required files, skill metadata, and original source preservation."""
+import json, re, sys
 from pathlib import Path
-import sys
-
 ROOT = Path(__file__).resolve().parents[1]
-required = [
-    "README.md", "AGENTS.md", "GEMINI.md",
-    "agents/peneliti.md", "agents/penulis.md", "agents/pemeriksa.md",
-    "skills/researcher/SKILL.md",
-    "skills/script-writer/SKILL.md",
-    "skills/fact-checker/SKILL.md",
-    "skills/youtube-content/SKILL.md",
-    "skills/prompt-architect/SKILL.md",
-    "platforms/gemini/README.md",
-    "platforms/chatgpt/README.md",
-    "platforms/ai-studio/README.md",
-]
-missing = [item for item in required if not (ROOT / item).is_file()]
-source_docs = list((ROOT / "docs/original").rglob("*.txt"))
-print(f"Original source documents: {len(source_docs)}")
-if missing:
-    print("Missing required files:")
-    for item in missing:
-        print(f" - {item}")
+errors=[]
+def require(path):
+    if not (ROOT/path).is_file(): errors.append(f"Missing: {path}")
+for p in ["README.md","AGENTS.md","GEMINI.md","toolkit.json","LICENSE-NOTICE.md",
+          "SECURITY.md","docs/SKILL-CATALOG.md","docs/INSTALLATION.md",
+          "platforms/gemini/README.md","platforms/chatgpt/README.md",
+          "platforms/ai-studio/README.md","scripts/install_skills.py"]:
+    require(p)
+data=json.loads((ROOT/"toolkit.json").read_text(encoding="utf-8"))
+for item in data["skills"]:
+    p=ROOT/item["path"]
+    if not p.is_file(): errors.append(f"Missing skill: {item['path']}"); continue
+    content=p.read_text(encoding="utf-8")
+    if not content.startswith("---\n") or "\nname:" not in content or "\ndescription:" not in content:
+        errors.append(f"Invalid frontmatter: {item['path']}")
+    for extra in ["examples.md","EVALUATION.md"]:
+        if not (p.parent/extra).is_file(): errors.append(f"Missing {p.parent/extra}")
+originals=list((ROOT/"docs"/"original").rglob("*.txt"))
+if len(originals) != 10: errors.append(f"Expected 10 preserved source docs; found {len(originals)}")
+if errors:
+    print("VALIDATION FAILED")
+    print("\n".join("- "+e for e in errors))
     sys.exit(1)
-if len(source_docs) != 10:
-    print("Expected 10 original text documents; check docs/original.")
-    sys.exit(1)
-print("Repository structure: OK")
+print(f"VALIDATION PASSED: {len(data['skills'])} skills, {len(originals)} original source documents.")

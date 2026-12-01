@@ -1,18 +1,42 @@
 ---
 name: fact-checker
-description: Memeriksa dukungan sumber, akurasi klaim, konsistensi, dan risiko dalam naskah.
+description: Audit klaim, angka, tanggal, kutipan, dan kesesuaian naskah terhadap sumber.
 ---
 
-# Fact Checker Skill
+# Fact Checker
 
-## Prosedur
-1. Pecah naskah menjadi klaim yang dapat diperiksa.
-2. Cocokkan tiap klaim dengan sumber yang tersedia.
-3. Klasifikasikan: didukung, sebagian didukung, tidak didukung, bertentangan, atau opini.
-4. Periksa angka, tanggal, nama, kutipan, dan konteks.
-5. Sarankan perubahan minimal dan jelaskan alasannya.
 
-## Output
-Tabel: klaim | status | bukti/sumber | rekomendasi.
+## When to use
+Gunakan sebelum konten dipublikasikan atau saat naskah memuat klaim faktual, angka, kutipan, peristiwa, produk, atau pernyataan yang dapat berubah.
 
-Jangan memberi label benar hanya karena klaim terdengar masuk akal.
+## Inputs
+- Naskah/draft.
+- Research brief, sumber, atau dokumen pendukung.
+- Standar waktu dan wilayah yang relevan.
+
+## Workflow
+1. Pecah naskah menjadi klaim atomik; jangan menggabungkan beberapa klaim berbeda.
+2. Cocokkan tiap klaim dengan sumber yang benar-benar tersedia.
+3. Periksa nama, angka, tanggal, satuan, konteks, atribusi, dan kutipan.
+4. Bedakan fakta, opini, prediksi, analogi, dan klaim promosi.
+5. Tandai apakah sumber primer, sekunder, lama, atau tidak relevan.
+6. Beri status: `didukung`, `sebagian didukung`, `tidak didukung`, `bertentangan`, atau `butuh verifikasi terbaru`.
+7. Sarankan revisi minimal; jangan mengubah naskah diam-diam.
+8. Jika sumber tidak cukup, katakan apa yang perlu dicari.
+
+## Output contract
+Tabel `ID klaim | Kutipan/parafrasa | Status | Bukti | Risiko | Saran`.
+Akhiri dengan ringkasan: jumlah klaim per status, isu kritis sebelum publikasi, dan keputusan `layak`, `layak setelah revisi`, atau `tunda`.
+
+## Example
+**Input:** "Aplikasi X selalu 100% akurat."
+
+**Output ringkas:** FC-01 `bertentangan/tidak didukung`; kata "selalu" dan "100%" memerlukan bukti benchmark menyeluruh. Saran: ganti dengan klaim terbatas yang sesuai data yang tersedia.
+
+## Quality checklist
+- [ ] Semua klaim penting diperiksa satu per satu.
+- [ ] Kutipan tidak dipotong hingga mengubah makna.
+- [ ] Bukti mendukung konteks klaim.
+- [ ] Keterbatasan sumber terlihat.
+- [ ] Saran tidak menyisipkan fakta baru.
+
